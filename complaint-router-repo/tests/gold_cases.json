@@ -1,0 +1,436 @@
+{
+  "_comment": "Gold-labeled UI complaint cases. 'team' = correct routing; 'signals' = full set of signals truly present. Used to score routing accuracy and per-signal precision/recall.",
+  "cases": [
+    {
+      "text": "Someone filed a claim with my SSN. I'm still employed and never applied for benefits.",
+      "team": "Fraud & Integrity",
+      "signals": [
+        "identity_fraud"
+      ]
+    },
+    {
+      "text": "A debit card for unemployment benefits I never claimed just arrived at my address. I think my identity was stolen.",
+      "team": "Fraud & Integrity",
+      "signals": [
+        "identity_fraud"
+      ]
+    },
+    {
+      "text": "Three weeks and still no payment. Rent is due tomorrow and I have nothing in my account.",
+      "team": "Payments & Disbursement",
+      "signals": [
+        "payment_blocked",
+        "acute_hardship",
+        "deadline_pressure"
+      ]
+    },
+    {
+      "text": "My weekly payment came in but it's half of what my determination letter said I'd get.",
+      "team": "Payments & Disbursement",
+      "signals": [
+        "payment_blocked",
+        "dispute"
+      ]
+    },
+    {
+      "text": "Got a notice saying I was overpaid $4,200 and must repay within 30 days, but I reported everything correctly.",
+      "team": "Overpayment & Recovery",
+      "signals": [
+        "payment_blocked",
+        "deadline_pressure",
+        "dispute"
+      ]
+    },
+    {
+      "text": "I want to request a waiver on the overpayment they say I owe. I can't afford to pay it back.",
+      "team": "Overpayment & Recovery",
+      "signals": [
+        "dispute",
+        "acute_hardship"
+      ]
+    },
+    {
+      "text": "My claim was denied for not meeting work-search requirements, but I logged every application. I want to appeal.",
+      "team": "Appeals & Adjudication",
+      "signals": [
+        "dispute"
+      ]
+    },
+    {
+      "text": "My benefits were stopped with no explanation and my hearing is next week. I can't reach anyone.",
+      "team": "Appeals & Adjudication",
+      "signals": [
+        "benefits_stopped",
+        "deadline_pressure"
+      ]
+    },
+    {
+      "text": "I think my base-period wages are wrong \u2014 they left out my last employer entirely, which lowered my benefit amount.",
+      "team": "Eligibility & Determination",
+      "signals": [
+        "dispute"
+      ]
+    },
+    {
+      "text": "Am I even eligible if I quit for a medical reason? I want to understand the determination rules.",
+      "team": "Eligibility & Determination",
+      "signals": []
+    },
+    {
+      "text": "Where can I download my 1099-G for last year? I need it to file my taxes.",
+      "team": "Tax & Employer Accounts",
+      "signals": [
+        "document_request"
+      ]
+    },
+    {
+      "text": "As an employer, I believe my unemployment contribution rate was miscalculated this quarter.",
+      "team": "Tax & Employer Accounts",
+      "signals": [
+        "dispute"
+      ]
+    },
+    {
+      "text": "Just checking the status of my weekly certification I filed on Monday.",
+      "team": "General Inquiry & Access",
+      "signals": [
+        "status_check"
+      ]
+    },
+    {
+      "text": "I can't log in \u2014 the password reset email never arrives and I need to certify today.",
+      "team": "General Inquiry & Access",
+      "signals": [
+        "deadline_pressure"
+      ]
+    },
+    {
+      "text": "How long does it usually take to get a decision after I submit my application?",
+      "team": "General Inquiry & Access",
+      "signals": [
+        "status_check"
+      ]
+    },
+    {
+      "text": "My employer is disputing my claim saying I was fired for cause, but I was laid off. I need to appeal this.",
+      "team": "Appeals & Adjudication",
+      "signals": [
+        "dispute"
+      ]
+    },
+    {
+      "text": "I haven't been paid in over a month and I'm about to lose my apartment. Please help.",
+      "team": "Payments & Disbursement",
+      "signals": [
+        "payment_blocked",
+        "acute_hardship"
+      ]
+    },
+    {
+      "text": "Someone used my Social Security number to collect benefits in another state. This is identity theft.",
+      "team": "Fraud & Integrity",
+      "signals": [
+        "identity_fraud"
+      ]
+    },
+    {
+      "text": "I need a copy of my payment history statement for the past six months.",
+      "team": "General Inquiry & Access",
+      "signals": [
+        "document_request"
+      ]
+    },
+    {
+      "text": "They garnished my refund for an overpayment I already appealed and won. This is a mistake and the deadline to respond is in 5 days.",
+      "team": "Overpayment & Recovery",
+      "signals": [
+        "dispute",
+        "deadline_pressure",
+        "payment_blocked"
+      ]
+    },
+    {
+      "text": "I reported my part-time earnings every week, so why am I suddenly being told I owe money back?",
+      "team": "Overpayment & Recovery",
+      "signals": [
+        "dispute",
+        "payment_blocked"
+      ]
+    },
+    {
+      "text": "The amount on my overpayment notice is wrong \u2014 it double-counts a week I already repaid. Please correct it.",
+      "team": "Overpayment & Recovery",
+      "signals": [
+        "dispute"
+      ]
+    },
+    {
+      "text": "I set up a payment plan months ago but the balance hasn't moved. Something is being recorded incorrectly.",
+      "team": "Overpayment & Recovery",
+      "signals": [
+        "dispute"
+      ]
+    },
+    {
+      "text": "They denied my waiver request without explanation and the appeal window closes in 7 days.",
+      "team": "Overpayment & Recovery",
+      "signals": [
+        "dispute",
+        "deadline_pressure"
+      ]
+    },
+    {
+      "text": "My weekly amount dropped by $80 with no notice and no letter explaining why. This seems like an error.",
+      "team": "Payments & Disbursement",
+      "signals": [
+        "payment_blocked",
+        "dispute"
+      ]
+    },
+    {
+      "text": "I switched banks and updated my info, but my deposit went to the old closed account. Where is it now?",
+      "team": "Payments & Disbursement",
+      "signals": [
+        "payment_blocked"
+      ]
+    },
+    {
+      "text": "Two of my weekly payments never arrived even though both weeks show as paid in the portal.",
+      "team": "Payments & Disbursement",
+      "signals": [
+        "payment_blocked",
+        "dispute"
+      ]
+    },
+    {
+      "text": "My card was locked for fraud review and now I can't access two weeks of benefits I'm owed.",
+      "team": "Payments & Disbursement",
+      "signals": [
+        "payment_blocked"
+      ]
+    },
+    {
+      "text": "I am completely out of money for groceries this week because my payment is stuck in pending.",
+      "team": "Payments & Disbursement",
+      "signals": [
+        "payment_blocked",
+        "acute_hardship"
+      ]
+    },
+    {
+      "text": "Someone changed my direct deposit details without my permission and rerouted my benefits.",
+      "team": "Fraud & Integrity",
+      "signals": [
+        "identity_fraud",
+        "payment_blocked"
+      ]
+    },
+    {
+      "text": "I got a 1099-G for benefits I never received. I think a fraudulent claim was filed in my name.",
+      "team": "Fraud & Integrity",
+      "signals": [
+        "identity_fraud"
+      ]
+    },
+    {
+      "text": "My employer told me a claim was filed under my name while I'm still working full-time here.",
+      "team": "Fraud & Integrity",
+      "signals": [
+        "identity_fraud"
+      ]
+    },
+    {
+      "text": "There are two claims open under my SSN from different states. I only ever filed one.",
+      "team": "Fraud & Integrity",
+      "signals": [
+        "identity_fraud"
+      ]
+    },
+    {
+      "text": "I want to formally appeal the denial \u2014 I have documentation proving I was available for work.",
+      "team": "Appeals & Adjudication",
+      "signals": [
+        "dispute"
+      ]
+    },
+    {
+      "text": "The appeals decision went against me and I disagree with how the examiner read my evidence. What's next?",
+      "team": "Appeals & Adjudication",
+      "signals": [
+        "dispute"
+      ]
+    },
+    {
+      "text": "My hearing is scheduled for Thursday but I never received the packet of evidence to review.",
+      "team": "Appeals & Adjudication",
+      "signals": [
+        "deadline_pressure"
+      ]
+    },
+    {
+      "text": "I was disqualified for misconduct but it was a misunderstanding. I need to challenge this decision.",
+      "team": "Appeals & Adjudication",
+      "signals": [
+        "dispute"
+      ]
+    },
+    {
+      "text": "My benefits were halted mid-claim pending a fact-finding interview that keeps getting rescheduled.",
+      "team": "Appeals & Adjudication",
+      "signals": [
+        "benefits_stopped"
+      ]
+    },
+    {
+      "text": "The determination says I voluntarily quit, but my hours were cut to zero. I want to dispute that finding.",
+      "team": "Eligibility & Determination",
+      "signals": [
+        "dispute"
+      ]
+    },
+    {
+      "text": "My weekly benefit amount was calculated using only two of my four quarters of wages.",
+      "team": "Eligibility & Determination",
+      "signals": [
+        "dispute"
+      ]
+    },
+    {
+      "text": "I was found ineligible because they have me listed as a 1099 contractor, but I was a W-2 employee.",
+      "team": "Eligibility & Determination",
+      "signals": [
+        "dispute"
+      ]
+    },
+    {
+      "text": "Can you explain how the monetary determination works? I don't understand my eligibility letter.",
+      "team": "Eligibility & Determination",
+      "signals": []
+    },
+    {
+      "text": "My out-of-state wages from last year aren't showing on my claim, which lowered my weekly amount.",
+      "team": "Eligibility & Determination",
+      "signals": [
+        "dispute"
+      ]
+    },
+    {
+      "text": "I need to file a wage protest \u2014 my former employer reported far less than I actually earned.",
+      "team": "Eligibility & Determination",
+      "signals": [
+        "dispute"
+      ]
+    },
+    {
+      "text": "As an employer, I was charged for a claim by someone who was never on my payroll. Please correct it.",
+      "team": "Tax & Employer Accounts",
+      "signals": [
+        "dispute"
+      ]
+    },
+    {
+      "text": "My SUTA rate jumped this year and I'd like an explanation of how it was calculated.",
+      "team": "Tax & Employer Accounts",
+      "signals": [
+        "dispute"
+      ]
+    },
+    {
+      "text": "I submitted my quarterly wage report twice by mistake. How do I get the duplicate removed?",
+      "team": "Tax & Employer Accounts",
+      "signals": []
+    },
+    {
+      "text": "I need a corrected 1099-G; the one I received lists the wrong benefit total.",
+      "team": "Tax & Employer Accounts",
+      "signals": [
+        "dispute",
+        "document_request"
+      ]
+    },
+    {
+      "text": "Where do I find the form to report a new hire as an employer?",
+      "team": "Tax & Employer Accounts",
+      "signals": [
+        "document_request"
+      ]
+    },
+    {
+      "text": "I need to download a copy of all my certification confirmations from this year.",
+      "team": "General Inquiry & Access",
+      "signals": [
+        "document_request"
+      ]
+    },
+    {
+      "text": "What's the phone number to speak to a live representative about my claim?",
+      "team": "General Inquiry & Access",
+      "signals": []
+    },
+    {
+      "text": "My account is locked after too many login attempts. How do I unlock it?",
+      "team": "General Inquiry & Access",
+      "signals": []
+    },
+    {
+      "text": "Can I change my preferred payment method from check to direct deposit?",
+      "team": "General Inquiry & Access",
+      "signals": []
+    },
+    {
+      "text": "I just want to confirm my weekly claim for last week went through successfully.",
+      "team": "General Inquiry & Access",
+      "signals": [
+        "status_check"
+      ]
+    },
+    {
+      "text": "How do I report that I started a new job and need to stop my claim?",
+      "team": "General Inquiry & Access",
+      "signals": []
+    },
+    {
+      "text": "My benefits stopped and I have an eviction notice for next week. I need this resolved immediately.",
+      "team": "Payments & Disbursement",
+      "signals": [
+        "benefits_stopped",
+        "acute_hardship",
+        "deadline_pressure"
+      ]
+    },
+    {
+      "text": "Identity thieves opened a claim with my information and now my real claim is frozen pending review.",
+      "team": "Fraud & Integrity",
+      "signals": [
+        "identity_fraud",
+        "benefits_stopped"
+      ]
+    },
+    {
+      "text": "I'm appealing the overpayment, I can't afford the repayment, and the deadline to respond is tomorrow.",
+      "team": "Overpayment & Recovery",
+      "signals": [
+        "dispute",
+        "acute_hardship",
+        "deadline_pressure"
+      ]
+    },
+    {
+      "text": "They garnished my wages over an overpayment I'm actively disputing. This needs to stop now.",
+      "team": "Overpayment & Recovery",
+      "signals": [
+        "dispute",
+        "payment_blocked"
+      ]
+    },
+    {
+      "text": "My claim was denied, I have a hearing next week, and I've had no income for a month.",
+      "team": "Appeals & Adjudication",
+      "signals": [
+        "dispute",
+        "deadline_pressure",
+        "acute_hardship"
+      ]
+    }
+  ]
+}

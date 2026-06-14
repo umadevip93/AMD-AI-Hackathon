@@ -1,0 +1,4 @@
+requests>=2.31
+streamlit>=1.30
+# Inference server (run separately, on the AMD GPU):
+#   vllm  (installed via the ROCm vLLM Docker image, not pip on the client)
